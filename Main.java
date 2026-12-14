@@ -1,6 +1,6 @@
 import javax.swing.*;
 
-public class System {
+public class Main {
 
     public static void main(String[] args) {
         Main obLog = new Main(); //making an object to call the login

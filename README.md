@@ -61,17 +61,17 @@ Student-Managment-System/
 
 ## Getting started
 
-Prerequisite: a JDK. The student menu runs on its own:
+Prerequisite: a JDK.
 
 ```bash
 git clone https://github.com/Syf-Almjd/Student-Managment-System.git
 cd Student-Managment-System
 mkdir -p out
-javac -d out AIUSystem.java
-java -cp out AIUSystem
+javac -d out *.java
+java -cp out Main
 ```
 
-> **Build note:** `Main.java` declares `public class System`, which `javac` rejects (checked with OpenJDK 27: the public class must live in `System.java`) and which would also shadow `java.lang.System`. The login screen therefore needs that class renamed before it can be compiled; the repository is kept as submitted. The login credentials are hard-coded in `Main.java` (see the sample inputs in `Documentation.pdf`).
+> Start from `Main` for the welcome and login screens (checked with OpenJDK 27). The login is a hard-coded coursework demo; see the sample inputs in `Documentation.pdf`.
 
 ## Status and limitations
 
